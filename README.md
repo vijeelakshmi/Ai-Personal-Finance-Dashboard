@@ -3,8 +3,8 @@
 > A full‑stack web application that helps you track spending, forecast expenses, and get AI‑powered financial recommendations – all in one place.
 
 ![Dashboard Preview] 
-*(Replace with an actual screenshot of your dashboard)*
-![alt text]({1AD25103-70B7-4384-B622-712EDA6747B4}.png)
+<img width="1920" height="907" alt="{42FCF055-A219-4542-B8B0-A8D2A74BC759}" src="https://github.com/user-attachments/assets/0a7d1d4f-b2f4-45c3-b550-862e160a24b7" />
+
 ---
 
 ## 📖 Table of Contents
